@@ -11,3 +11,4 @@
 ^CITATION.cff
 ^_brand\.yml$
 ^logos$
+^\.zenodo\.json$
